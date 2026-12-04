@@ -42,28 +42,32 @@ O objetivo é demonstrar, em um ambiente totalmente controlado e isolado, como e
 
 ```powershell
 py -m pip install cryptography pynput
+```
+
 1. Simulação de Ransomware:
 
 Execução do script de criptografia sobre os arquivos da pasta test_files/:
 
-PowerShell
+```PowerShell
 py ransomware.py
 (O script gera o arquivo chave.key, criptografa os arquivos encontrados em test_files/ e cria LEIA ISSO.txt.)
+```
 
 2. Simulação de Keylogger:
 
 Execução do script de monitoramento de teclas com pynput:
 
-PowerShell
+```PowerShell
 py keylogger.py
 (O script grava os caracteres digitados em log.txt e trata teclas especiais como espaço, quebra de linha, tabulação, backspace e ESC, ignorando modificadores como Shift, Ctrl, Alt, Caps Lock e Cmd.)
+```
 
-📎 Resultados
+## 📎 Resultados
 Ransomware: A execução percorreu o diretório test_files/, gerou a chave em chave.key, criptografou os arquivos-alvo utilizando Fernet e gerou a mensagem de resgate em LEIA ISSO.txt, demonstrando o impacto da criptografia não autorizada sobre dados.
 
 Keylogger: O listener da biblioteca pynput capturou corretamente os caracteres alfanuméricos e teclas especiais em log.txt, ignorando teclas de controle configuradas no conjunto ignorar, evidenciando o risco de exposição de informações digitadas caso um processo malicioso obtenha execução no sistema.
 
-🛡️ Medidas de Prevenção e Defesa
+## 🛡️ Medidas de Prevenção e Defesa
 Backups regulares, versionados e isolados (regra 3-2-1): fundamental para restaurar arquivos após incidentes de ransomware sem depender de chaves ou pagamento de resgate.
 
 Antivírus e soluções EDR ativos: detecção comportamental de processos que alteram múltiplos arquivos em sequência ou registram hooks/listeners de teclado.
