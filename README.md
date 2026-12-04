@@ -62,11 +62,11 @@ py keylogger.py
 ```
 
 ## 📎 Resultados
-Ransomware: A execução percorreu o diretório test_files/, gerou a chave em chave.key, criptografou os arquivos-alvo utilizando Fernet e gerou a mensagem de resgate em LEIA ISSO.txt, demonstrando o impacto da criptografia não autorizada sobre dados.
+- Ransomware: A execução percorreu o diretório test_files/, gerou a chave em chave.key, criptografou os arquivos-alvo utilizando Fernet e gerou a mensagem de resgate em LEIA ISSO.txt, demonstrando o impacto da criptografia não autorizada sobre dados.
 
 ![Criptografado](screenshots/encrypt.jpeg)
 
-Keylogger: O listener da biblioteca pynput capturou corretamente os caracteres alfanuméricos e teclas especiais em log.txt, ignorando teclas de controle configuradas no conjunto ignorar, evidenciando o risco de exposição de informações digitadas caso um processo malicioso obtenha execução no sistema.
+- Keylogger: O listener da biblioteca pynput capturou corretamente os caracteres alfanuméricos e teclas especiais em log.txt, ignorando teclas de controle configuradas no conjunto ignorar, evidenciando o risco de exposição de informações digitadas caso um processo malicioso obtenha execução no sistema.
 
 ![Teste](screenshots/teste_whatsapp.jpeg)
 ![TXT](screenshots/txt_keylogger.jpeg)
