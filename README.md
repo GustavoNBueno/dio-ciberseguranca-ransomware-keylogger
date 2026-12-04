@@ -75,8 +75,8 @@ Princípio do menor privilégio e controle de execução: restringir permissões
 
 Higiene digital e prevenção de acesso inicial: evitar execução de arquivos de origem duvidosa, manter o sistema atualizado e utilizar autenticação forte.
 
-# ⚠️ Aviso Legal
+### ⚠️ Aviso Legal
 Este projeto tem finalidade exclusivamente educacional, desenvolvido em ambiente de laboratório próprio e isolado. O desenvolvimento ou uso de malwares, ransomwares ou ferramentas de captura de teclas sem autorização expressa é crime previsto em lei (Lei nº 12.737/2012 e Lei Geral de Proteção de Dados). O autor não se responsabiliza pelo uso indevido das informações aqui apresentadas.
 
-# 👤 Autor
+### 👤 Autor
 Projeto desenvolvido por Gustavo Bueno como parte do bootcamp de Cybersecurity da DIO.
