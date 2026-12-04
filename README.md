@@ -1,4 +1,3 @@
-Markdown
 # dio-ciberseguranca-ransomware-keylogger
 
 Este projeto foi desenvolvido como parte do bootcamp de Cybersecurity da DIO, com o objetivo de aplicar na prática conceitos de análise de malwares, criptografia simétrica e segurança defensiva utilizando **Python**. A atividade consiste em simular o funcionamento básico de um **ransomware** (criptografia de arquivos dentro de um diretório de teste com `Fernet` e geração de nota de resgate) e de um **keylogger** (captura de teclas pressionadas com `pynput` e registro em arquivo de log local).
@@ -76,8 +75,8 @@ Princípio do menor privilégio e controle de execução: restringir permissões
 
 Higiene digital e prevenção de acesso inicial: evitar execução de arquivos de origem duvidosa, manter o sistema atualizado e utilizar autenticação forte.
 
-⚠️ Aviso Legal
+#⚠️ Aviso Legal
 Este projeto tem finalidade exclusivamente educacional, desenvolvido em ambiente de laboratório próprio e isolado. O desenvolvimento ou uso de malwares, ransomwares ou ferramentas de captura de teclas sem autorização expressa é crime previsto em lei (Lei nº 12.737/2012 e Lei Geral de Proteção de Dados). O autor não se responsabiliza pelo uso indevido das informações aqui apresentadas.
 
-👤 Autor
+#👤 Autor
 Projeto desenvolvido por Gustavo Bueno como parte do bootcamp de Cybersecurity da DIO.
